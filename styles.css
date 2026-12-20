@@ -82,10 +82,18 @@ h2 { margin: 0; font-size: clamp(34px, 4vw, 46px); line-height: 1.08; }
 .poster::before, .poster::after { position: absolute; z-index: -1; content: ''; border-radius: 50%; }
 .poster::before { width: 220px; height: 220px; top: -60px; right: -50px; border: 1px solid rgba(255,255,255,.22); box-shadow: 0 0 0 19px rgba(255,255,255,.04), 0 0 0 42px rgba(255,255,255,.03); }
 .poster::after { width: 170px; height: 170px; bottom: -102px; left: -32px; background: rgba(255,255,255,.1); }
-.poster.signal { background: linear-gradient(145deg, #172932, #326072 55%, #c35a4d); }
-.poster.moon { background: linear-gradient(145deg, #462d42, #987185 52%, #e0b89c); }
-.poster.horizon { background: linear-gradient(145deg, #351a1c, #a92a31 55%, #f18d53); }
-.poster.mi { background: linear-gradient(145deg, #182c36, #597c7b 48%, #c0926c); }
+.poster.Love { background:
+    url("images/love.jpg") center / contain no-repeat,
+    linear-gradient(145deg, #182c36, #597c7b 48%, #c0926c);}
+.poster.mansion { background:
+    url("images/mansion.jpg") center / contain no-repeat,
+    linear-gradient(145deg, #182c36, #597c7b 48%, #c0926c); }
+.poster.No Hate {  background:
+    url("images/hate.jpg") center / contain no-repeat,
+    linear-gradient(145deg, #182c36, #597c7b 48%, #c0926c); }
+.poster.The inherit {  background:
+    url("images/inherit.jpg") center / contain no-repeat,
+    linear-gradient(145deg, #182c36, #597c7b 48%, #c0926c); }
 .poster-code { position: absolute; top: 17px; left: 17px; color: rgba(255,255,255,.78); font-size: 9px; font-weight: 700; letter-spacing: 2px; }
 .poster-symbol { color: rgba(255,255,255,.8); font-family: 'Playfair Display', Georgia, serif; font-size: 76px; font-weight: 500; line-height: 1; text-shadow: 0 8px 22px rgba(0,0,0,.18); }
 .poster-title { position: absolute; right: 17px; bottom: 16px; left: 17px; color: white; font-family: 'Playfair Display', Georgia, serif; font-size: 22px; line-height: 1.05; text-shadow: 0 2px 8px rgba(0,0,0,.35); }
