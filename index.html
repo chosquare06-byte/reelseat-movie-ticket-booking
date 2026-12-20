@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e1e1e">
+  <title>ReelSeat | Movie tickets made simple</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="ReelSeat home">
+      <span class="brand-mark" aria-hidden="true">R</span>
+      <span>reel<span class="brand-light">seat</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation" data-i18n-aria="navLabel">
+      <a class="nav-link active" href="#movies" data-i18n="navMovies">Movies</a>
+      <a class="nav-link" href="#booking" data-i18n="navBook">Book tickets</a>
+    </nav>
+    <div class="header-actions">
+      <button class="language-toggle" id="language-toggle" type="button" aria-label="Switch to Myanmar language">မြန်မာ</button>
+      <a class="header-cta" href="#movies"><span data-i18n="findMovie">Find a movie</span> <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="live-dot"></span> <span data-i18n="heroEyebrow">YOUR NEXT NIGHT OUT</span></p>
+        <h1 id="hero-title" data-i18n-html="heroTitle">Good films.<br><span>Great seats.</span></h1>
+        <p class="hero-text" data-i18n="heroText">Choose a movie, pick your seats, and get your ticket in a few simple steps.</p>
+        <a class="hero-link" href="#movies"><span data-i18n="explore">Explore what’s showing</span> <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="hero-orbit orbit-one"></div>
+        <div class="hero-orbit orbit-two"></div>
+        <div class="hero-ticket">
+          <div class="ticket-notch"></div>
+          <span class="ticket-kicker" data-i18n="admitOne">ADMIT ONE</span>
+          <span class="ticket-play">▶</span>
+          <span class="ticket-rule"></span>
+          <span class="ticket-number">RS · 2026</span>
+        </div>
+        <div class="hero-caption" data-i18n-html="heroCaption">THE SHOW<br>STARTS HERE</div>
+      </div>
+      <div class="hero-bottom"><span data-i18n="heroBottomLeft">01 / CINEMA</span><span data-i18n="heroBottomRight">MAKE TONIGHT A MOVIE NIGHT</span></div>
+    </section>
+
+    <section class="section movies-section" id="movies" aria-labelledby="movies-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow dark-eyebrow" data-i18n="moviesEyebrow">ON THE BIG SCREEN</p>
+          <h2 id="movies-title" data-i18n="moviesTitle">Now showing</h2>
+        </div>
+        <p class="section-note" data-i18n="moviesNote">Pick a film to start your booking.</p>
+      </div>
+      <div class="movie-grid" id="movie-grid" aria-label="Movies available to book"></div>
+    </section>
+
+    <section class="section booking-section" id="booking" aria-labelledby="booking-title">
+      <div class="booking-heading">
+        <div>
+          <p class="eyebrow dark-eyebrow" data-i18n="bookingEyebrow">YOUR BOOKING</p>
+          <h2 id="booking-title" data-i18n="bookingTitle">Choose your seats</h2>
+        </div>
+        <p class="booking-help" data-i18n="bookingHelp">Select a showtime, then tap the seats you want.</p>
+      </div>
+
+      <div class="booking-layout">
+        <div class="booking-main">
+          <section class="booking-step" aria-labelledby="date-heading">
+            <div class="step-heading">
+              <span class="step-number">01</span>
+              <h3 id="date-heading" data-i18n="pickDate">Pick a date</h3>
+            </div>
+            <div class="date-list" id="date-list" role="group" aria-label="Choose a screening date" data-i18n-aria="dateGroup"></div>
+          </section>
+
+          <section class="booking-step" aria-labelledby="time-heading">
+            <div class="step-heading">
+              <span class="step-number">02</span>
+              <h3 id="time-heading" data-i18n="pickTime">Pick a showtime</h3>
+              <span class="hall-label" data-i18n="hallLabel">Downtown Cinema · Hall 2</span>
+            </div>
+            <div class="time-list" id="time-list" role="group" aria-label="Choose a showtime" data-i18n-aria="timeGroup"></div>
+          </section>
+
+          <section class="booking-step subtitle-step" aria-labelledby="subtitle-heading">
+            <div class="step-heading">
+              <span class="step-number">03</span>
+              <h3 id="subtitle-heading" data-i18n="subtitleHeading">Subtitle language</h3>
+            </div>
+            <label class="subtitle-label" for="subtitle-language" data-i18n="subtitleLabel">Choose the subtitle language shown during the movie</label>
+            <select class="subtitle-select" id="subtitle-language" aria-label="Subtitle language">
+              <option value="en">English</option>
+              <option value="my">မြန်မာ</option>
+            </select>
+          </section>
+
+          <section class="booking-step seats-step" aria-labelledby="seat-heading">
+            <div class="step-heading seat-heading-row">
+              <span class="step-number">04</span>
+              <h3 id="seat-heading" data-i18n="chooseSeats">Choose your seats</h3>
+              <div class="seat-legend" aria-label="Seat legend" data-i18n-aria="seatLegend">
+                <span><i class="legend-seat available"></i><span data-i18n="available">Available</span></span>
+                <span><i class="legend-seat chosen"></i><span data-i18n="selected">Selected</span></span>
+                <span><i class="legend-seat sold"></i><span data-i18n="unavailable">Unavailable</span></span>
+              </div>
+            </div>
+            <div class="screen-wrap">
+              <div class="screen-glow"></div>
+              <div class="screen" data-i18n="screen">SCREEN</div>
+              <div class="seat-map" id="seat-map" aria-label="Cinema seat map" data-i18n-aria="seatMap"></div>
+              <p class="seat-hint" data-i18n="seatHint">Seat selection is simulated for this demo booking.</p>
+            </div>
+          </section>
+        </div>
+
+        <aside class="summary-panel" aria-labelledby="summary-title">
+          <div class="summary-topline"><span data-i18n="summaryTop">BOOKING SUMMARY</span><span class="summary-dash"></span></div>
+          <h3 id="summary-title" data-i18n="summaryTitle">Your movie night</h3>
+          <div class="summary-movie">
+            <div class="summary-poster" id="summary-poster" aria-hidden="true"></div>
+            <div><p class="summary-title" id="summary-movie-title"></p><p class="summary-genre" id="summary-movie-meta"></p></div>
+          </div>
+          <div class="summary-details">
+            <div class="detail-row"><span data-i18n="cinema">Cinema</span><strong id="summary-cinema">Downtown · Hall 2</strong></div>
+            <div class="detail-row"><span data-i18n="date">Date</span><strong id="summary-date">Choose a date</strong></div>
+            <div class="detail-row"><span data-i18n="showtime">Showtime</span><strong id="summary-time">Choose a time</strong></div>
+            <div class="detail-row"><span data-i18n="seats">Seats</span><strong id="summary-seats">None selected</strong></div>
+            <div class="detail-row"><span data-i18n="subtitles">Subtitles</span><strong id="summary-subtitle">Myanmar</strong></div>
+          </div>
+          <div class="price-row"><span id="ticket-count">0 tickets</span><strong id="summary-total">Ks 0</strong></div>
+          <p class="price-note" data-i18n="priceNote">Ks 8,500 per ticket · demo price</p>
+          <label class="name-label" for="customer-name" data-i18n="yourName">Your name</label>
+          <input id="customer-name" class="name-input" type="text" maxlength="36" autocomplete="name" placeholder="Enter your name" data-i18n-placeholder="namePlaceholder">
+          <button class="confirm-button" id="confirm-button" type="button" disabled><span data-i18n="confirmBooking">Confirm booking</span> <span aria-hidden="true">↗</span></button>
+          <p class="demo-note"><span aria-hidden="true">ⓘ</span> <span data-i18n="demoNote">Demo only. No payment will be collected.</span></p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="how-section" aria-labelledby="how-title">
+      <div class="how-intro"><p class="eyebrow" data-i18n="howEyebrow">SIMPLE BY DESIGN</p><h2 id="how-title" data-i18n-html="howTitle">From pick to<br>popcorn.</h2></div>
+      <div class="how-steps">
+        <div class="how-item"><span>01</span><div><h3 data-i18n="howMovieTitle">Choose your film</h3><p data-i18n="howMovieText">Browse the current movies and select your favorite.</p></div></div>
+        <div class="how-item"><span>02</span><div><h3 data-i18n="howSeatsTitle">Pick the seats</h3><p data-i18n="howSeatsText">Choose the seats that work for your group.</p></div></div>
+        <div class="how-item"><span>03</span><div><h3 data-i18n="howConfirmTitle">Confirm the booking</h3><p data-i18n="howConfirmText">Review your demo ticket details and total.</p></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true">R</span><span>reel<span class="brand-light">seat</span></span></a>
+    <p data-i18n="footerText">Movie ticket booking system · Student project prototype</p>
+    <a href="#top" data-i18n="backToTop">Back to top ↑</a>
+  </footer>
+
+  <div class="modal-backdrop" id="confirmation-modal" hidden>
+    <section class="confirmation-card" role="dialog" aria-modal="true" aria-labelledby="confirmation-title" aria-describedby="confirmation-description">
+      <button class="modal-close" id="modal-close" type="button" aria-label="Close confirmation" data-i18n-aria="closeConfirmation">×</button>
+      <div class="confirmation-icon" aria-hidden="true">✓</div>
+      <p class="eyebrow dark-eyebrow" data-i18n="bookingConfirmed">BOOKING CONFIRMED</p>
+      <h2 id="confirmation-title" data-i18n="modalTitle">You’re going to the movies.</h2>
+      <p id="confirmation-description" class="confirmation-description"></p>
+      <div class="confirmation-ticket" id="confirmation-ticket"></div>
+      <p class="modal-demo" data-i18n="modalDemo">This prototype does not process real payments or reserve real cinema seats.</p>
+      <button class="modal-done" id="modal-done" type="button" data-i18n="done">Done</button>
+    </section>
+  </div>
+</body>
+</html>
