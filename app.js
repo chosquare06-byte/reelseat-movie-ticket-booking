@@ -5,10 +5,10 @@ const SEATS_PER_ROW = 8;
 const UNAVAILABLE_SEATS = new Set(['A3', 'A4', 'B6', 'C2', 'C3', 'D7', 'E2', 'F8']);
 
 const movies = [
-  { id: 'signal', title: { en: 'Ninety-Nine Paintings', my: 'ပြားကိုးဆယ် ပန်းချီ'}, genre: { en: 'Drama', my: 'ဒရာမာ' }, duration: '2h 08m', rating: 'PG-13', symbol: 'S', posterClass: 'signal', tag: { en: 'NEW', my: 'အသစ်' } },
-  { id: 'moon', title: { en: 'The Private Mansion', my: 'ပုဂ္ဂလစံအိမ်' }, genre: { en: 'Horror', my: 'သည်းထိတ်ရင်ဖို' }, duration: '1h 54m', rating: 'PG', symbol: 'M', posterClass: 'moon', tag: { en: 'DRAMA', my: 'ဒရာမာ' } },
-  { id: 'horizon', title: { en: 'No hate', my: 'မုန်း၍မဟူ' }, genre: { en: 'love', my: 'အချစ်' }, duration: '2h 01m', rating: 'PG-13', symbol: 'R', posterClass: 'No Hate', tag: { en: 'ACTION', my: 'အက်ရှင်' } },
-  { id: 'mi', title: { en: 'Inherit', my: 'အမွေဆက်ခံ' }, genre: { en: 'Horror', my: 'သည်းထိတ်ရင်ဖို' }, duration: '1h 56m', rating: '2018', symbol: 'မီ', posterClass: 'mi', tag: { en: 'MYANMAR FILM', my: 'မြန်မာရုပ်ရှင်' } },
+  { id: 'signal', title: { en: 'Ninety-Nine Paintings', my: 'ပြားကိုးဆယ် ပန်းချီ'}, genre: { en: 'Drama', my: 'ဒရာမာ' }, duration: '2h 08m', rating: 'PG-13', symbol: 'P', posterClass: 'Love', tag: { en: 'NEW', my: 'အသစ်' } },
+  { id: 'moon', title: { en: 'The Private Mansion', my: 'ပုဂ္ဂလစံအိမ်' }, genre: { en: 'Horror', my: 'သည်းထိတ်ရင်ဖို' }, duration: '1h 54m', rating: 'PG', symbol: 'T', posterClass: 'Mansion', tag: { en: 'Horror', my: 'သည်းထိတ်ရင်ဖို' } },
+  { id: 'horizon', title: { en: 'No hate', my: 'မုန်း၍မဟူ' }, genre: { en: 'love', my: 'အချစ်' }, duration: '2h 01m', rating: 'PG-13', symbol: 'N', posterClass: 'No Hate', tag: { en: '', my:'Love 'အချစ်' } },
+  { id: 'mi', title: { en: 'Inherit', my: 'အမွေဆက်ခံ' }, genre: { en: 'Horror', my: 'သည်းထိတ်ရင်ဖို' }, duration: '1h 56m', rating: '2018', symbol: 'T', posterClass: 'The inherit', tag: { en: ' THAI FILM', my: 'ထိုင်းရုပ်ရှင်' } },
 ];
 
 const translations = {
